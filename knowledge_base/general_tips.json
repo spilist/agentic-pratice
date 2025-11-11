@@ -1,0 +1,32 @@
+{
+  "category": "general_tips",
+  "description": "Cross-cutting email marketing tips and best practices",
+  "stats": {
+    "total_tips": 1,
+    "categories": 1,
+    "total_sources": 1,
+    "last_updated": "2025-11-11T11:57:15.874Z"
+  },
+  "tips_by_category": {
+    "subject_lines": [
+      {
+        "id": "tip_001",
+        "source_file": "article_001.json",
+        "source_url": "https://www.reallygoodemails.com/categories/onboarding",
+        "type": "tip",
+        "category": "subject_lines",
+        "tip_title": "Personalization Increases Open Rates by 26%",
+        "tip_content": "General Onboarding Email Best Practices\n\n### Tip: Personalization Increases Open Rates by 26%\n\nStudies show that subject lines including the recipient's name or company name see significantly higher open rates. Keep personalization natural and contextual.\n\n**Examples:**\n- ❌ Generic: \"Welcome to our product\"\n- ✅ Personalized: \"Sarah, welcome to Acme Corp's workspace\"\n- ✅ Contextual: \"Your Acme Corp team is ready to collaborate\"\n\n### Best Practice: Time Your Onboarding Sequence\n\nDon't send everyth",
+        "examples": [
+          "\"Welcome to our product\"",
+          "\"Sarah, welcome to Acme Corp's workspace\"",
+          "\"Your Acme Corp team is ready to collaborate\""
+        ],
+        "applicability": [
+          "onboarding",
+          "all"
+        ]
+      }
+    ]
+  }
+}

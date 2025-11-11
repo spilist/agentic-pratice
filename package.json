@@ -1,0 +1,29 @@
+{
+  "name": "email-marketing-kb",
+  "version": "1.0.0",
+  "description": "Email Marketing Knowledge Base extraction system - Phase 1",
+  "main": "index.js",
+  "scripts": {
+    "fetch": "node scripts/fetch-and-convert.js test_url.txt",
+    "extract": "node scripts/create-structured-json.js",
+    "validate": "node scripts/validate-schema.js",
+    "group": "node scripts/group-by-category.js",
+    "check": "node scripts/check-completeness.js",
+    "pipeline": "npm run fetch && npm run extract && npm run group && npm run check"
+  },
+  "keywords": [
+    "email-marketing",
+    "knowledge-base",
+    "web-scraping",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "turndown": "^7.1.2",
+    "cheerio": "^1.0.0-rc.12",
+    "ajv": "^8.12.0",
+    "ajv-formats": "^2.1.1"
+  }
+}

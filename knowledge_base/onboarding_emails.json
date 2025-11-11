@@ -1,0 +1,85 @@
+{
+  "category": "onboarding",
+  "description": "Onboarding emails for new user activation and welcome sequences",
+  "stats": {
+    "total_templates": 3,
+    "total_sources": 1,
+    "last_updated": "2025-11-11T11:57:15.873Z"
+  },
+  "templates": [
+    {
+      "id": "onb_001",
+      "source_file": "article_001.json",
+      "source_url": "https://www.reallygoodemails.com/categories/onboarding",
+      "type": "email_template",
+      "category": "onboarding",
+      "email": {
+        "subject_line": "Welcome to Slack – let's get you started**",
+        "body_markdown": "Slack: Welcome to Your Team Workspace\n\n**\nFrom: Slack\n\nSlack's onboarding email focuses on immediate value and quick wins. The email guides new users through three simple steps to get started.\n\n**Email Content:**\n\nWelcome to Slack!\n\nYour team is waiting for you. Here's how to get started in just 3 easy steps:\n\n1. **Create your first channel** - Organize conversations by project or team\n2. **Invite your teammates** - Collaboration is better together\n3. **Start a conversation** - Say hello and see how easy it is\n\n[Get Started Now →]\n\nNeed help? Check out our quick start guide or watch this 2-minute video.\n\nHappy collaborating!\nThe Slack Team\n\n**Why this works:**\n\n- Single, clear call-to-action reduces decision paralysis\n- 3-step onboarding checklist breaks down the process into manageable actions\n- Social proof element (\"Your team is waiting\") creates urgency\n- Action-oriented - Provides support resources without overwhelming the user\n- Focuses on the core value proposition (collaboration) immediately"
+      },
+      "key_tactics": [
+        "Single, clear call-to-action reduces decision paralysis",
+        "3-step onboarding checklist breaks down the process into manageable actions",
+        "Social proof element (\"Your team is waiting\") creates urgency",
+        "Action-oriented subject line sets expectations",
+        "Provides support resources without overwhelming the user"
+      ],
+      "metadata": {
+        "company": "Slack"
+      }
+    },
+    {
+      "id": "onb_002",
+      "source_file": "article_001.json",
+      "source_url": "https://www.reallygoodemails.com/categories/onboarding",
+      "type": "email_template",
+      "category": "onboarding",
+      "email": {
+        "subject_line": "You're all set – now let's get your files in Dropbox",
+        "body_markdown": "Dropbox: Your Files, Everywhere\n\n\nCompany: Dropbox\n\nDropbox takes a different approach by emphasizing the benefit (access anywhere) rather than the features.\n\nWelcome to Dropbox!\n\nNow you can access your files from anywhere – your computer, phone, or the web.\n\n**Get started:**\n- Install Dropbox on your computer\n- Download the mobile app\n- Share your first file\n\n[Install Dropbox Desktop →]\n\n**Pro tip:** Drag files into your Dropbox folder and they'll automatically sync across all your devices.\n\n**Key tactics:**\n\n- Benefit-focused messaging (\"access anywhere\" vs \"sync technology\")\n- Multiple entry points for different user preferences (desktop, mobile, web)\n- Single primary CTA with clear next step\n- Pro tip provides advanced value without complicating the message\n-"
+      },
+      "key_tactics": [
+        "Install Dropbox on your computer",
+        "Benefit-focused messaging (\"access anywhere\" vs \"sync technology\")",
+        "Multiple entry points for different user preferences (desktop, mobile, web)",
+        "Single primary CTA with clear next step",
+        "Pro tip provides advanced value without complicating the message"
+      ],
+      "metadata": {
+        "company": "Dropbox"
+      }
+    },
+    {
+      "id": "onb_003",
+      "source_file": "article_001.json",
+      "source_url": "https://www.reallygoodemails.com/categories/onboarding",
+      "type": "email_template",
+      "category": "onboarding",
+      "email": {
+        "subject_line": "Welcome to Grammarly – Your writing assistant is ready",
+        "body_markdown": "Grammarly: Start Writing Better Today\n\n\nFrom: Grammarly\n\n**Email Body:**\n\nHi there,\n\nWelcome to Grammarly! We're excited to help you write with clarity and confidence.\n\nYour browser extension is installed and ready to help you across the web – in Gmail, Google Docs, social media, and more.\n\n**Here's what Grammarly will do for you:**\n- Catch grammar and spelling mistakes\n- Suggest clearer word choices\n- Help you strike the right tone\n- Explain each suggestion so you can learn\n\nTry it now by composing an email or document. You'll see Grammarly's suggestions appear as you type.\n\n[See Grammarly in Action →]\n\nNot sure where to start? Check out our quick 90-second tutorial.\n\nHappy writing!\nThe Grammarly Team\n\n**What makes this effective:**\n\n- Immediately confirms the product is working (\"extension is installed\")\n- Lists clear benefits in bullet format for easy scanning\n- Shows the product in context (where it works)\n- Educational angle (\"explain each suggestion\") adds value beyond the tool\n- Low friction CTA (just start typing)\n- Short tutorial option for uncertain users"
+      },
+      "key_tactics": [
+        "Catch grammar and spelling mistakes",
+        "Suggest clearer word choices",
+        "Help you strike the right tone",
+        "Explain each suggestion so you can learn",
+        "Immediately confirms the product is working (\"extension is installed\")"
+      ],
+      "metadata": {
+        "company": "Grammarly"
+      }
+    }
+  ],
+  "related_tips": [
+    {
+      "id": "tip_001",
+      "category": "subject_lines",
+      "tip_title": "Personalization Increases Open Rates by 26%",
+      "applicability": [
+        "onboarding",
+        "all"
+      ]
+    }
+  ]
+}

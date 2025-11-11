@@ -1,0 +1,187 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["source_url", "scraped_at", "items"],
+  "properties": {
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "description": "Original URL of the scraped content"
+    },
+    "scraped_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp when content was processed"
+    },
+    "items": {
+      "type": "array",
+      "description": "Array of extracted email templates and tips",
+      "items": {
+        "oneOf": [
+          { "$ref": "#/definitions/emailTemplate" },
+          { "$ref": "#/definitions/tip" }
+        ]
+      }
+    }
+  },
+  "definitions": {
+    "emailTemplate": {
+      "type": "object",
+      "required": ["type", "category", "email", "key_tactics"],
+      "properties": {
+        "type": {
+          "const": "email_template"
+        },
+        "category": {
+          "type": "string",
+          "enum": ["onboarding", "reactivation", "retention", "upsell", "announcement", "other"],
+          "description": "Type of email based on its purpose"
+        },
+        "metadata": {
+          "type": "object",
+          "properties": {
+            "company": {
+              "type": "string",
+              "description": "Company that sent this email"
+            },
+            "industry": {
+              "type": "string",
+              "description": "Industry sector (e.g., B2B SaaS, E-commerce)"
+            },
+            "company_stage": {
+              "type": "string",
+              "enum": ["startup", "growth", "enterprise"],
+              "description": "Company maturity stage"
+            }
+          }
+        },
+        "email": {
+          "type": "object",
+          "required": ["subject_line", "body_markdown"],
+          "properties": {
+            "subject_line": {
+              "type": "string",
+              "description": "Email subject line"
+            },
+            "preview_text": {
+              "type": "string",
+              "description": "Email preview/preheader text"
+            },
+            "body_structure": {
+              "type": "object",
+              "description": "Structural breakdown of email sections",
+              "properties": {
+                "sections": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "type": {
+                        "type": "string",
+                        "enum": ["hero", "content", "cta", "footer", "social_proof", "other"]
+                      },
+                      "content": { "type": "string" },
+                      "url": { "type": "string" }
+                    }
+                  }
+                }
+              }
+            },
+            "body_markdown": {
+              "type": "string",
+              "description": "Full email body in Markdown format"
+            }
+          }
+        },
+        "trigger_condition": {
+          "type": "object",
+          "description": "When and why this email is sent",
+          "properties": {
+            "event": {
+              "type": "string",
+              "description": "Event that triggers the email (e.g., user_signup_completed)"
+            },
+            "timing": {
+              "type": "string",
+              "description": "When to send (e.g., immediate, 3 days after)"
+            },
+            "segment": {
+              "type": "string",
+              "description": "Target user segment (e.g., all_new_users, inactive_users)"
+            }
+          }
+        },
+        "key_tactics": {
+          "type": "array",
+          "items": { "type": "string" },
+          "minItems": 1,
+          "description": "What makes this email effective (3-5 tactical insights)"
+        },
+        "reported_metrics": {
+          "type": "object",
+          "description": "Performance metrics if mentioned",
+          "properties": {
+            "open_rate": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "click_rate": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "conversion_rate": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "source": {
+              "type": "string",
+              "description": "Where these metrics came from (official, estimated, etc.)"
+            }
+          }
+        }
+      }
+    },
+    "tip": {
+      "type": "object",
+      "required": ["type", "category", "tip_title", "tip_content"],
+      "properties": {
+        "type": {
+          "const": "tip"
+        },
+        "category": {
+          "type": "string",
+          "enum": ["subject_lines", "copywriting", "design", "timing", "segmentation", "testing", "other"],
+          "description": "Type of marketing tip"
+        },
+        "tip_title": {
+          "type": "string",
+          "description": "Concise summary of the tip"
+        },
+        "tip_content": {
+          "type": "string",
+          "description": "Detailed explanation of the tip"
+        },
+        "examples": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Concrete examples or before/after comparisons"
+        },
+        "source_quote": {
+          "type": "string",
+          "description": "Direct quote from source if applicable"
+        },
+        "applicability": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["onboarding", "reactivation", "retention", "upsell", "announcement", "all"]
+          },
+          "description": "Which email types this tip applies to"
+        }
+      }
+    }
+  }
+}
